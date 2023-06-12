@@ -1,1 +1,2 @@
-Welcome to the Carnage-Wiki wiki!
+Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.gg/reddayz).
+Whilst you are here, please make sure you read and understand the rules and come say hi.
