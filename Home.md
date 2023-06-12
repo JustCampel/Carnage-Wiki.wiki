@@ -1,2 +1,2 @@
-Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.gg/reddayz).
+Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.com/invite/Ax8CTzzdR4).
 Whilst you are here, please make sure you read and understand the rules and come say hi.
